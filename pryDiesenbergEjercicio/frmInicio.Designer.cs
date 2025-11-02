@@ -38,7 +38,7 @@
             lblBienvenida.AutoSize = true;
             lblBienvenida.Font = new Font("Segoe UI", 30F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblBienvenida.ForeColor = Color.DarkGreen;
-            lblBienvenida.Location = new Point(145, 102);
+            lblBienvenida.Location = new Point(144, 102);
             lblBienvenida.Margin = new Padding(6, 0, 6, 0);
             lblBienvenida.Name = "lblBienvenida";
             lblBienvenida.Size = new Size(868, 106);
