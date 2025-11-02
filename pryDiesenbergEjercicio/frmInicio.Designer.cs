@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmInicio));
             lblBienvenida = new Label();
             btnAceptar = new Button();
             SuspendLayout();
@@ -64,6 +65,8 @@
             ClientSize = new Size(1070, 454);
             Controls.Add(btnAceptar);
             Controls.Add(lblBienvenida);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(6);
             Name = "frmInicio";
             StartPosition = FormStartPosition.CenterScreen;

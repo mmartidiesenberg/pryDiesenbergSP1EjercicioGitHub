@@ -19,8 +19,7 @@ public partial class frmLogin : Form
                     (txtUsuario.Text == "Operador" &&
                     txtContraseña.Text == "ope246$"))
                 {
-                    frmInicio inicio = new frmInicio();
-                    inicio.Show();
+                    MessageBox.Show("Acceso Aceptado");
                 }
                 else
                 {

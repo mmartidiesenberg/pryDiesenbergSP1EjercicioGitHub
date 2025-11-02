@@ -115,6 +115,7 @@ partial class frmLogin
         Controls.Add(txtContraseña);
         Controls.Add(lblContraseña);
         Controls.Add(lblUsuario);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
         Icon = (Icon)resources.GetObject("$this.Icon");
         Margin = new Padding(6);
         Name = "frmLogin";

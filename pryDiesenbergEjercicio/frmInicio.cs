@@ -19,7 +19,8 @@ namespace pryDiesenbergEjercicio
 
         private void btnAceptar_Click(object sender, EventArgs e)
         {
-            
+            frmLogin frmLogin = new frmLogin();
+            frmLogin.ShowDialog();
         }
 
         private void frmInicio_Load(object sender, EventArgs e)
